@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <title>Lab1 web</title>
+</head>
+<body>
+    <div class="label">
+        <h1>Дубовец Дмитрий Александрович</h1>
+        <h2>Группа:P3215 Вариант:13924</h2>
+        <img class="kot" width="140" height="120" src="kot_1.jpg">
+        <img class="kot2" width="140" height="120" src="kot_2.jpg">
+    </div>
+
+    <div class="main">
+        <div class="zalupa">
+            <canvas id="canvas" width="600" height="600"></canvas>
+        </div>
+
+        <div class="side-panel">
+                
+
+            <div class="form">
+                <h4>Значение X:</h4>
+                <div class="input-group">
+                    <select name="X" id="select">
+                        <option value="">Выберите вариант</option>
+                        <option value="-3">-3</option>
+                        <option value="-2">-2</option>
+                        <option value="-1">-1</option>
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form">
+                <h4>Значение Y:</h4>
+                <div class="input-group">
+                    <input placeholder="Введите Y(-5..5)" id="yInput" name="yValue">
+                </div>
+            </div>
+
+            <div class="form">
+                <h4>Значение R:</h4>
+                <div class="input-group" id="rGroup">
+                    <label><input type="radio" name="knopka" value="1">1</label>
+                    <label><input type="radio" name="knopka" value="2">2</label>
+                    <label><input type="radio" name="knopka" value="3">3</label>
+                    <label><input type="radio" name="knopka" value="4">4</label>
+                    <label><input type="radio" name="knopka" value="5">5</label>
+                </div>
+            </div>
+
+            <button id="checkBtn" type="button">Проверить</button>
+            <div id="error"></div>
+            <button id="clearBtn" type="button">Очистить LS</button>
+        </div>
+    </div>
+
+    
+    <div class="table">
+        <table id="resultTable">
+            <thead>
+                <tr>
+                    <th>X</th>
+                    <th>Y</th>
+                    <th>R</th>
+                    <th>Результат</th>
+                    <th>Ответ сервера(мс) | Время</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+        </table>
+    </div>
+
+    <script src="script_canvas.js"></script>
+    <script src="main_script.js"></script>
+</body>
+</html>
